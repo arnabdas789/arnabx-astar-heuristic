@@ -1,7 +1,7 @@
-# arnabx-astar-heuristic — Deep AST & Security Audit (Pass #1)
+# arnabx-astar-heuristic — Deep AST & Security Audit (Pass #2)
 
-- **Last Verified:** `2027-01-02 14:00:49 IST`
-- **Total Files:** `11` | **Total Lines:** `92`
+- **Last Verified:** `2027-01-02 14:03:09 IST`
+- **Total Files:** `13` | **Total Lines:** `110`
 - **Python AST Functions/Classes:** `0` | **JS Functions:** `0`
 - **Security Sink Warnings:** `0`
-- **Merkle Seal:** `3B7A8590FDF364BF`
+- **Merkle Seal:** `0F95F152BAFDE7A7`
